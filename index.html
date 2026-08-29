@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>17暗黑爆料免费吃_沉浸式影视互动体验_剧情向游戏推荐</title>
+    <meta name="description" content="17暗黑爆料免费吃官方资讯站，全面介绍这款创新影视互动游戏的核心剧情与多线结局。从角色成长路径到关键抉择点，从幕后拍摄花絮到玩法攻略，这里为你呈现完整世界观。无论新手还是忠实玩家，都能找到深度内容。立即访问解锁专属影游体验！">
+    <meta name="keywords" content="17暗黑爆料免费吃,影视互动游戏,剧情向游戏,麻豆传媒,沉浸式剧情游戏">
+    <style>
+        /* ========== CSS Variables ========== */
+        :root {
+            --primary: #6C4FF6;
+            --primary-light: #8B6FF7;
+            --primary-gradient: linear-gradient(135deg, #6C4FF6 0%, #00D9FF 100%);
+            --accent: #00D9FF;
+            --bg-dark: #0B0E1A;
+            --bg-card: rgba(255, 255, 255, 0.06);
+            --bg-glass: rgba(255, 255, 255, 0.08);
+            --text-main: #E8ECF1;
+            --text-sub: #8F9BB3;
+            --radius-lg: 24px;
+            --radius-pill: 70px;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.35);
+            --shadow-hover: 0 16px 48px rgba(108, 79, 246, 0.25);
+            --nav-height: 64px;
+            --gray-line: rgba(255, 255, 255, 0.08);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background: var(--bg-dark);
+            color: var(--text-main);
+            font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+            font-size: 16px;
+            line-height: 1.9;
+            overflow-x: hidden;
+            position: relative;
+        }
+        /* ========== 粒子背景 Canvas ========== */
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        /* 所有内容层 */
+        nav,
+        header,
+        main,
+        footer,
+        section {
+            position: relative;
+            z-index: 1;
+        }
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* ========== 导航栏 ========== */
+        #navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-height);
+            background: rgba(11, 14, 26, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--gray-line);
+            z-index: 1000;
+        }
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            text-decoration: none;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            background: var(--primary-gradient);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(108, 79, 246, 0.3);
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+        }
+        .logo-text {
+            color: var(--text-main);
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .logo-text span {
+            display: block;
+            font-size: 12px;
+            font-weight: 400;
+            color: var(--text-sub);
+            letter-spacing: 2px;
+            margin-top: -2px;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-menu a {
+            color: var(--text-sub);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .nav-menu a:hover {
+            color: var(--accent);
+        }
+        .nav-menu .btn-ghost {
+            padding: 8px 20px;
+            border: 1px solid var(--primary);
+            border-radius: 20px;
+            color: var(--primary-light);
+        }
+        .nav-menu .btn-ghost:hover {
+            background: rgba(108, 79, 246, 0.15);
+            color: var(--accent);
+        }
+        /* ========== Banner ========== */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: radial-gradient(circle at 20% 30%, rgba(108, 79, 246, 0.25) 0%, transparent 60%),
+                radial-gradient(circle at 80% 70%, rgba(0, 217, 255, 0.15) 0%, transparent 50%),
+                linear-gradient(180deg, #0B0E1A 0%, #0F1428 100%);
+            overflow: hidden;
+            padding-top: var(--nav-height);
+        }
+        .banner::before {
+            content: '';
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle, rgba(108, 79, 246, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -80px;
+            right: -60px;
+            animation: floatGlow 8s ease-in-out infinite;
+            z-index: 0;
+        }
+        .banner::after {
+            content: '';
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            background: radial-gradient(circle, rgba(0, 217, 255, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: 10%;
+            left: 15%;
+            animation: floatGlow 10s ease-in-out infinite reverse;
+            z-index: 0;
+        }
+        @keyframes floatGlow {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translateY(-20px) scale(1.05);
+                opacity: 1;
+            }
+        }
+        .banner .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+        }
+        .banner-left {
+            flex: 1;
+            max-width: 560px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            border-radius: 50px;
+            padding: 8px 18px;
+            font-size: 14px;
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            margin-bottom: 24px;
+            animation: fadeInUp 0.6s ease;
+        }
+        .banner-tag::before {
+            content: '→';
+            color: var(--accent);
+            font-weight: 700;
+        }
+        .banner h1 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--text-main);
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+            animation: fadeInUp 0.8s ease;
+        }
+        .banner h1 .highlight {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .banner-desc {
+            font-size: 17px;
+            color: var(--text-sub);
+            line-height: 1.8;
+            margin-bottom: 28px;
+            max-width: 480px;
+            animation: fadeInUp 1s ease;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 32px;
+            animation: fadeInUp 1.2s ease;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 6px 16px;
+            font-size: 14px;
+            color: var(--text-main);
+            transition: background 0.3s;
+        }
+        .banner-tags span:hover {
+            background: rgba(255, 255, 255, 0.14);
+        }
+        .banner-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            animation: fadeInUp 1.4s ease;
+        }
+        .btn-primary {
+            background: var(--primary-gradient);
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 14px 36px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 20px rgba(108, 79, 246, 0.35);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(108, 79, 246, 0.5);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: var(--text-main);
+            font-size: 16px;
+            font-weight: 500;
+            padding: 12px 32px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: translateY(-3px);
+        }
+        /* Banner 右栏——显示器 */
+        .banner-right {
+            flex: 1;
+            max-width: 520px;
+            animation: fadeInUp 1s ease;
+        }
+        .monitor {
+            background: #0D1120;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 16px 16px 20px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(108, 79, 246, 0.1);
+            position: relative;
+        }
+        .monitor-status {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+        .monitor-status span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: block;
+        }
+        .monitor-status .dot-red {
+            background: #FF5F57;
+        }
+        .monitor-status .dot-yellow {
+            background: #FEBC2E;
+        }
+        .monitor-status .dot-green {
+            background: #28C840;
+        }
+        .monitor-body {
+            display: flex;
+            gap: 16px;
+            background: linear-gradient(145deg, #151A30 0%, #0D1120 100%);
+            border-radius: 14px;
+            padding: 20px;
+            min-height: 260px;
+        }
+        .monitor-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 90px;
+            flex-shrink: 0;
+        }
+        .monitor-logo {
+            width: 64px;
+            height: 64px;
+            background: var(--primary-gradient);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            box-shadow: 0 8px 20px rgba(108, 79, 246, 0.3);
+        }
+        .monitor-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-main);
+            text-align: center;
+            line-height: 1.3;
+        }
+        .monitor-name small {
+            display: block;
+            color: var(--text-sub);
+            font-weight: 400;
+            font-size: 11px;
+        }
+        .monitor-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .ring-gauge {
+            width: 140px;
+            height: 140px;
+        }
+        .ring-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.08);
+            stroke-width: 8;
+        }
+        .ring-progress {
+            fill: none;
+            stroke: url(#ringGrad);
+            stroke-width: 8;
+            stroke-linecap: round;
+            stroke-dasharray: 314;
+            stroke-dashoffset: 94;
+            transform: rotate(-90deg);
+            transform-origin: center;
+            animation: ringRotate 4s ease-in-out infinite;
+        }
+        @keyframes ringRotate {
+            0% {
+                stroke-dashoffset: 120;
+            }
+            50% {
+                stroke-dashoffset: 70;
+            }
+            100% {
+                stroke-dashoffset: 120;
+            }
+        }
+        .ring-value {
+            fill: var(--text-main);
+            font-size: 24px;
+            font-weight: 700;
+            text-anchor: middle;
+        }
+        .ring-label {
+            fill: var(--text-sub);
+            font-size: 11px;
+            text-anchor: middle;
+        }
+        .monitor-right {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+        }
+        .monitor-right ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .monitor-right li {
+            display: flex;
+            flex-direction: column;
+        }
+        .monitor-right li span {
+            font-size: 12px;
+            color: var(--text-sub);
+            margin-bottom: 2px;
+        }
+        .monitor-right li b {
+            font-size: 16px;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+        /* ========== 通用模块标题 ========== */
+        .section-title {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: var(--text-main);
+            letter-spacing: -0.5px;
+        }
+        .section-title p {
+            color: var(--text-sub);
+            font-size: 16px;
+        }
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: var(--primary-gradient);
+            margin: 20px auto;
+            border-radius: 3px;
+        }
+        /* ========== 核心优势模块 ========== */
+        #section-advantage {
+            padding: 100px 0;
+            background: linear-gradient(180deg, #0B0E1A 0%, #11162A 50%, #0B0E1A 100%);
+            position: relative;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .advantage-card {
+            background: var(--bg-glass);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-pill);
+            padding: 40px 32px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(108, 79, 246, 0.3);
+        }
+        .advantage-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+            box-shadow: 0 8px 24px rgba(108, 79, 246, 0.35);
+        }
+        .advantage-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+        .advantage-card p {
+            font-size: 15px;
+            color: var(--text-sub);
+            line-height: 1.7;
+        }
+        /* ========== 精选视频模块 ========== */
+        #section-video {
+            padding: 100px 0 80px;
+            background: var(--bg-dark);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(0, 217, 255, 0.2);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-category {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            border-radius: 30px;
+            padding: 4px 12px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            z-index: 2;
+        }
+        .play-btn {
+            width: 56px;
+            height: 56px;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(4px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--primary);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 12px;
+            padding: 2px 10px;
+            font-size: 12px;
+            color: #fff;
+            z-index: 2;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-sub);
+            margin-bottom: 14px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-sub);
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 12px;
+        }
+        /* ========== 相关资讯模块 ========== */
+        #section-news {
+            padding: 100px 0 80px;
+            background: linear-gradient(180deg, #0B0E1A 0%, #0F1428 50%, #0B0E1A 100%);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-auto-rows: 1fr;
+            gap: 28px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(108, 79, 246, 0.25);
+        }
+        .news-date {
+            color: var(--primary-light);
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.4;
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+        }
+        .news-link {
+            margin-top: auto;
+            color: var(--text-sub);
+            font-size: 14px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .news-link:hover {
+            color: var(--accent);
+        }
+        /* ========== FAQ模块 ========== */
+        #section-faq {
+            padding: 100px 0 80px;
+            background: var(--bg-dark);
+        }
+        .faq-list {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            margin-bottom: 20px;
+            overflow: hidden;
+            transition: box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .faq-item:hover {
+            border-color: rgba(108, 79, 246, 0.2);
+            box-shadow: var(--shadow-card);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 24px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+            color: var(--text-main);
+            font-size: 17px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+        .faq-question .faq-icon {
+            margin-left: auto;
+            transition: transform 0.3s ease;
+            color: var(--text-sub);
+            font-size: 14px;
+        }
+        .faq-item.active .faq-question {
+            color: var(--primary-light);
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .faq-answer-inner {
+            padding: 0 24px 20px;
+            color: var(--text-sub);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+        .faq-answer-inner ul {
+            padding-left: 20px;
+        }
+        .faq-answer-inner li {
+            margin-bottom: 6px;
+        }
+        /* ========== 评论模块 ========== */
+        #section-comment {
+            padding: 100px 0 80px;
+            background: linear-gradient(180deg, #0B0E1A 0%, #11162A 50%, #0B0E1A 100%);
+        }
+        .comment-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            display: flex;
+            gap: 40px;
+            box-shadow: var(--shadow-card);
+        }
+        .comment-form-wrapper {
+            flex: 0 0 340px;
+        }
+        .comment-form {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .comment-form input,
+        .comment-form textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 14px 16px;
+            color: var(--text-main);
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .comment-form input::placeholder,
+        .comment-form textarea::placeholder {
+            color: var(--text-sub);
+        }
+        .comment-form input:focus,
+        .comment-form textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        .comment-form button {
+            align-self: flex-start;
+            background: var(--primary-gradient);
+            border: none;
+            color: #fff;
+            border-radius: 30px;
+            padding: 12px 28px;
+            font-size: 15px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .comment-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(108, 79, 246, 0.35);
+        }
+        .comment-list-wrapper {
+            flex: 1;
+        }
+        .comment-list-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 15px;
+            color: var(--text-sub);
+        }
+        .comment-list {
+            height: 520px;
+            overflow-y: auto;
+            padding-right: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            scroll-behavior: smooth;
+        }
+        .comment-list::-webkit-scrollbar {
+            width: 4px;
+        }
+        .comment-list::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+        }
+        .comment-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-lg);
+            padding: 16px 20px;
+            transition: background 0.3s;
+        }
+        .comment-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .comment-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-nickname {
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--text-main);
+        }
+        .comment-time {
+            margin-left: auto;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .comment-tag {
+            display: inline-block;
+            background: rgba(108, 79, 246, 0.15);
+            border-radius: 20px;
+            padding: 2px 10px;
+            font-size: 12px;
+            color: var(--primary-light);
+            margin-bottom: 8px;
+        }
+        .comment-content {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .comment-footer {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .comment-footer span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .comment-footer span:hover {
+            color: var(--accent);
+        }
+        .comment-loadmore {
+            text-align: center;
+            padding: 20px 0 0;
+            color: var(--text-sub);
+            font-size: 14px;
+        }
+        .comment-loadmore i {
+            display: inline-block;
+            animation: bounceDown 2s infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        /* ========== 页脚 ========== */
+        footer {
+            background: #080B14;
+            border-top: 1px solid var(--gray-line);
+            padding: 40px 0;
+            text-align: center;
+        }
+        footer p {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 2;
+        }
+        footer a {
+            color: var(--text-sub);
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: var(--accent);
+        }
+        /* ========== 通用动画 ========== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in {
+            animation: fadeInUp 0.8s ease both;
+        }
+        /* ========== 响应式 ========== */
+        @media (max-width: 992px) {
+            .banner .container {
+                flex-direction: column;
+                gap: 40px;
+                padding-top: 20px;
+                padding-bottom: 20px;
+            }
+            .banner {
+                height: auto;
+                min-height: auto;
+                padding-top: calc(var(--nav-height) + 30px);
+                padding-bottom: 40px;
+            }
+            .banner-left {
+                max-width: 100%;
+                text-align: center;
+            }
+            .banner-desc {
+                margin: 0 auto 28px;
+            }
+            .banner-tags,
+            .banner-buttons {
+                justify-content: center;
+            }
+            .banner-right {
+                max-width: 100%;
+            }
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-container {
+                flex-direction: column;
+                padding: 24px;
+            }
+            .comment-form-wrapper {
+                flex: none;
+                width: 100%;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 20px;
+            }
+            .nav-menu a:not(.btn-ghost) {
+                display: none;
+            }
+            .banner h1 {
+                font-size: 36px;
+            }
+            .section-title h2 {
+                font-size: 28px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .monitor-body {
+                flex-direction: column;
+                align-items: center;
+            }
+            .monitor-right {
+                align-items: center;
+            }
+            .monitor-right ul {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 16px;
+            }
+        }
+        @media (max-width: 480px) {
+            .nav-inner {
+                padding: 0 12px;
+            }
+            .logo-text {
+                font-size: 18px;
+            }
+            .banner h1 {
+                font-size: 28px;
+            }
+            .banner-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn-primary,
+            .btn-outline {
+                width: 100%;
+                text-align: center;
+            }
+            .comment-container {
+                padding: 16px;
+            }
+            .monitor {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- ===== 导航栏 ===== -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6h-6z"/></svg>
+                </span>
+                <span class="logo-text">麻豆传媒<span>FILM GAME STUDIO</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">留言板</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ===== Banner ===== -->
+    <header class="banner">
+        <div class="container">
+            <div class="banner-left">
+                <div class="banner-tag">全新版本热映中</div>
+                <h1><span class="highlight">17暗黑爆料免费吃</span><br>你的选择，决定结局</h1>
+                <p class="banner-desc">突破传统线性叙事，电影级互动体验。七条命运线，数十个关键抉择，每一次选择都能改变故事的走向。</p>
+                <div class="banner-tags">
+                    <span>🎬 影视级画面</span>
+                    <span>🔀 多线叙事</span>
+                    <span>🎯 自由抉择</span>
+                </div>
+                <div class="banner-buttons">
+                    <button class="btn-primary" onclick="alert('感谢关注！正式版将于2026年上线，敬请期待。')">立即体验</button>
+                    <button class="btn-outline" onclick="alert('了解更多：本页面全面介绍了17暗黑爆料免费吃的玩法、剧情与幕后。')">了解更多</button>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="monitor">
+                    <div class="monitor-status">
+                        <span class="dot-red"></span>
+                        <span class="dot-yellow"></span>
+                        <span class="dot-green"></span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="monitor-logo">🎮</div>
+                            <div class="monitor-name">麻豆传媒<small>互动内容平台</small></div>
+                        </div>
+                        <div class="monitor-center">
+                            <svg class="ring-gauge" viewBox="0 0 120 120">
+                                <defs>
+                                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00D9FF"/>
+                                        <stop offset="100%" stop-color="#6C4FF6"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle class="ring-bg" cx="60" cy="60" r="50"/>
+                                <circle class="ring-progress" cx="60" cy="60" r="50"/>
+                                <text x="60" y="55" text-anchor="middle" class="ring-value">70%</text>
+                                <text x="60" y="72" text-anchor="middle" class="ring-label">探索进度</text>
+                            </svg>
+                        </div>
+                        <div class="monitor-right">
+                            <ul>
+                                <li><span>当前章节</span><b>第三章·雾港</b></li>
+                                <li><span>已收集线索</span><b>28 / 45</b></li>
+                                <li><span>好感度·林晚</span><b>82</b></li>
+                                <li><span>达成结局</span><b>2 / 7</b></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===== 核心优势模块 ===== -->
+    <section id="section-advantage">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心优势</h2>
+                <p>为什么17暗黑爆料免费吃值得你的选择</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎬</div>
+                    <h3>多线叙事引擎</h3>
+                    <p>每一次选择都通往不同结局，草蛇灰线伏笔千里，打造独一无二的个人剧情体验。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎨</div>
+                    <h3>影视级画面质感</h3>
+                    <p>电影镜头语言与实时渲染技术深度融合，光影之间尽显大荧幕质感。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🔀</div>
+                    <h3>开放式互动抉择</h3>
+                    <p>关键节点决策深度影响角色命运，七大结局百种支线待你解锁。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎙️</div>
+                    <h3>全明星配音阵容</h3>
+                    <p>数十位专业声优倾情演绎，沉浸式听觉体验拉满。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">☁️</div>
+                    <h3>跨端云存档</h3>
+                    <p>手机、平板、PC三端进度无缝同步，随时畅玩不中断。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">👥</div>
+                    <h3>社区共创玩法</h3>
+                    <p>玩家投票决定番外剧情走向，你的声音直通制作组。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频模块 ===== -->
+    <section id="section-video">
+        <div class="container">
+            <div class="section-title">
+                <h2>精选<span style="color: var(--accent);">视频</span></h2>
+                <p>从预告到解析，一网打尽所有精彩内容</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="video-category">📺 预告片</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">02:35</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">首曝预告片《末路迷局》</h3>
+                        <p class="video-desc">迷雾都市、亦敌亦友，所有答案藏于选择之间。</p>
+                        <div class="video-meta">
+                            <span>▶ 12.8万</span>
+                            <span>👍 5632</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">主推</span>
+                            <span class="tag">悬疑</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="video-category">🎭 角色宣传片</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">01:28</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">双面特工"林晚"的角色之旅</h3>
+                        <p class="video-desc">表面温柔保险员，实则身手不凡的特工。她的微笑背后藏着多少秘密？</p>
+                        <div class="video-meta">
+                            <span>▶ 8.4万</span>
+                            <span>👍 3241</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">角色</span>
+                            <span class="tag">特工</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="video-category">🎬 幕后花絮</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">04:12</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">动作捕捉拍摄实况</h3>
+                        <p class="video-desc">演员身穿动捕服摔摔打打，导演亲自示范走位，现场笑料不断。</p>
+                        <div class="video-meta">
+                            <span>▶ 6.2万</span>
+                            <span>👍 2156</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">花絮</span>
+                            <span class="tag">拍摄</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                        <span class="video-category">🔍 剧情解析</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">06:48</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">第三章"雾港疑云"线索全解读</h3>
+                        <p class="video-desc">失踪的灯塔看守人、地上的旧怀表、一封没有署名的信...三个关键线索指向惊人真相。</p>
+                        <div class="video-meta">
+                            <span>▶ 18.6万</span>
+                            <span>👍 9821</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">解析</span>
+                            <span class="tag">第二章</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+                        <span class="video-category">🕹️ 玩法演示</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">03:57</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">选择分支与好感度系统详解</h3>
+                        <p class="video-desc">如何触发隐藏结局？NPC好感度会影响哪些剧情？资深玩家手把手教你。</p>
+                        <div class="video-meta">
+                            <span>▶ 9.7万</span>
+                            <span>👍 4123</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">玩法</span>
+                            <span class="tag">攻略</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #5ee7df 0%, #b490ca 100%);">
+                        <span class="video-category">🎤 主创专访</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">07:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">导演谈互动叙事设计初心</h3>
+                        <p class="video-desc">我们想做的不是单纯“选A还是选B”，而是让玩家在困境中读懂人性的复杂。</p>
+                        <div class="video-meta">
+                            <span>▶ 15.2万</span>
+                            <span>👍 7832</span>
+                        </div>
+                        <div class="video-tags">
+                            <span class="tag-video">专访</span>
+                            <span class="tag">导演</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯模块 ===== -->
+    <section id="section-news">
+        <div class="container">
+            <div class="section-title">
+                <h2>相关资讯</h2>
+                <p>关于17暗黑爆料免费吃的一切最新动态</p>
+                <div class="divider"></div>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-date">2026-02-18</div>
+                    <h3 class="news-title">17暗黑爆料免费吃开启限量删档测试，多线剧情等你探索</h3>
+                    <p class="news-excerpt">本次测试新增二周目专属隐藏章节，参与即有机会获得正式版限定皮肤与珍藏周边。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-02-10</div>
+                    <h3 class="news-title">幕后特辑：如何打造电影级互动体验</h3>
+                    <p class="news-excerpt">从剧本打磨到分镜设计，从动作捕捉到配音调校，带你走近开发团队日与夜的日常。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-28</div>
+                    <h3 class="news-title">制作人访谈：我们想重新定义“选择”的意义</h3>
+                    <p class="news-excerpt">在17暗黑爆料免费吃中，没有绝对的对错，只有不同立场下的艰难取舍。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-15</div>
+                    <h3 class="news-title">新版本预告：高人气角色“林晚”个人支线上线</h3>
+                    <p class="news-excerpt">讲述她成为特工前的故事，玩家将操控年轻的“夜莺”执行首个暗杀任务。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-08</div>
+                    <h3 class="news-title">玩家社区热议：七大结局哪个最让你意难平？</h3>
+                    <p class="news-excerpt">“雾海沉船”结局以63%的提及率成为玩家心中最悲情选择，评论区泪目刷屏。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2025-12-30</div>
+                    <h3 class="news-title">喜报：17暗黑爆料免费吃获年度最佳叙事设计提名</h3>
+                    <p class="news-excerpt">在2025年星云奖评选中，17暗黑爆料免费吃获得最佳叙事设计、最佳互动体验两项提名。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题模块 ===== -->
+    <section id="section-faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>常见问题</h2>
+                <p>关于17暗黑爆料免费吃的深度答疑</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        <i class="fas fa-film"></i>
+                        <span>《17暗黑爆料免费吃》的核心剧情设定是什么？</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>故事背景设定在近未来的架空都市“临江城”，犯罪率持续攀升，警方内部渗透严重。</li>
+                                <li>玩家扮演一名记忆缺失的私家侦探“沈彻”，在调查离奇失踪案的过程中逐步找回记忆。</li>
+                                <li>主线案件为“七人失踪事件”，七名看似毫无关联的失踪者埋藏着同一组织“灰鸽”的阴谋。</li>
+                                <li>游戏通过碎片化信件、监控录像、人物证词等线索拼凑真相，叙事节奏由慢到快。</li>
+                                <li>根据玩家在关键节点的选择，可触发七个不同结局，涵盖真相反转、身份背叛、全员沉沦等主题。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-clock"></i>
+                        <span>游戏中的“时间回溯”系统与常见SL机制有何不同？</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>时间回溯消耗“记忆碎片”资源，碎片需通过完成支线任务或探索环境获得。</li>
+                                <li>回溯仅可回到之前的关键节点，而非任意时间点，这使玩家需要谨慎规划。</li>
+                                <li>已回溯的时间线会以“幽灵”方式留下标记，玩家可查看当时的选择。</li>
+                                <li>NPC会隐约感知到时间重置，在重复对话中表露出“既视感”，影响后续信任度。</li>
+                                <li>部分线索仅在特定回溯次数后才能出现，鼓励玩家探索不同选择路径。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-user-secret"></i>
+                        <span>角色“林晚”有哪些隐藏背景设定？</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>表面身份是保险调查员，实际是“灰鸽”组织的前特工，代号“夜莺”。</li>
+                                <li>在序章中故意接近主角，但并非协助，而是为了寻找组织内部的叛变者。</li>
+                                <li>林晚的个人任务线揭示她加入组织是为了查探兄长失踪的真相。</li>
+                                <li>她的办公桌左侧抽屉里的旧照片，拍的是童年时的兄妹二人，可作为关键线索。</li>
+                                <li>当林晚的好感度达到满值时，她会在警局码头场景中说出自己从未示人的代号。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-search"></i>
+                        <span>《17暗黑爆料免费吃》中哪条支线剧情最容易被忽略？</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>“灰鸽子邮局”支线：在第二章节的邮局废墟中，可找到一封1943年的旧信。</li>
+                                <li>该支线看似无关，但信中所提“河畔码头”与主线最终决战地点一致。</li>
+                                <li>完成此支线后，玩家可获得“锈蚀的钥匙”，用于打开办公室地下室的隐藏房间。</li>
+                                <li>隐藏房间内陈列着七位失踪者的生平物品，以及一本写满主角笔迹的日记。</li>
+                                <li>日记中夹着的干枯玫瑰，恰好是主角在序章中随手放在窗台上的那一朵，暗示时间悖论。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-exchange-alt"></i>
+                        <span>《17暗黑爆料免费吃》与2019年电视剧《临江迷局》的主要差异是什么？</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>电视剧受限于时长，删掉了“灰鸽”组织这一关键设定，游戏则将其作为核心谜底之一。</li>
+                                <li>剧中原主角徐峰是一名刑警，游戏改为失忆侦探沈彻，视角从刑侦转为悬疑探索。</li>
+                                <li>新增三位原创角色：神秘黑客“图灵”、记者“苏蔓”、反派手下“老猫”。</li>
+                                <li>剧版以开放性结局收尾，游戏则提供了完整的七大结局闭环叙事。</li>
+                                <li>游戏中可交互的案卷档案比电视剧公开的官方报告多出30余份，信息密度更高。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <i class="fas fa-music"></i>
+                        <span>游戏原声音乐有哪些隐藏彩蛋？</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>第三章电台广播中播放的《夜航星》，由制作人周辰作词作曲但未署名。</li>
+                                <li>音乐总监在酒吧场景的钢琴曲中混入了《临江迷局》的主题曲旋律作为变奏。</li>
+                                <li>每一个结局的片尾钢琴曲音阶排列规律对应主角记忆中一组重要电话号码。</li>
+                                <li>在“雾港”探索场景中，背景音效里的海鸥叫声来自开发团队在码头实地录音。</li>
+                                <li>数字版专辑第7首曲子比实体版多出30秒静默，静默后藏着“灰鸽”的摩斯电码。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言模块 ===== -->
+    <section id="section-comment">
+        <div class="container">
+            <div class="section-title">
+                <h2>评论留言</h2>
+                <p>来聊聊你对17暗黑爆料免费吃的感受与建议</p>
+                <div class="divider"></div>
+            </div>
+            <div class="comment-container">
+                <div class="comment-form-wrapper">
+                    <div class="comment-form">
+                        <input type="text" placeholder="你的昵称" maxlength="16" aria-label="昵称">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..." aria-label="留言内容"></textarea>
+                        <button class="btn-primary" onclick="handlePublish()">↑ 发布留言</button>
+                    </div>
+                </div>
+                <div class="comment-list-wrapper">
+                    <div class="comment-list-header">
+                        <span>全部留言（50）</span>
+                        <span>● 实时更新</span>
+                    </div>
+                    <div class="comment-list" id="commentList"></div>
+                    <div class="comment-loadmore">向下滑动查看更多留言 <i>↓</i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚 ===== -->
+    <footer>
+        <div class="container">
+            <p>© 2026 17暗黑爆料免费吃官方资讯站 · 版权所有</p>
+            <p>免责声明：本网站为影视游戏信息展示与讨论平台，所有内容均来自公开渠道，不涉及任何侵权内容。请支持正版。</p>
+        </div>
+    </footer>
+    <!-- ===== Font Awesome 图标库 ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- ===== 自定义 JavaScript ===== -->
+    <script>
+        // ===== 粒子背景 Canvas =====
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            const count = 60;
+            const colors = ['rgba(108,79,246,', 'rgba(0,217,255,'];
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                initParticles();
+            }
+            function initParticles() {
+                particles = [];
+                for (let i = 0; i < count; i++) {
+                    particles.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        vx: (Math.random() - 0.5) * 0.5,
+                        vy: (Math.random() - 0.5) * 0.5,
+                        radius: Math.random() * 2.5 + 0.5,
+                        color: colors[Math.floor(Math.random() * colors.length)],
+                        alpha: Math.random() * 0.5 + 0.1
+                    });
+                }
+            }
+            function draw() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (let i = 0; i < particles.length; i++) {
+                    const p = particles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                    if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color + p.alpha + ')';
+                    ctx.fill();
+                }
+                requestAnimationFrame(draw);
+            }
+            resize();
+            window.addEventListener('resize', resize);
+            draw();
+        })();
+        // ===== FAQ 手风琴交互 =====
+        const faqItems = document.querySelectorAll('.faq-item');
+        // 默认第一条展开
+        faqItems[0].classList.add('active');
+        faqItems[0].querySelector('.faq-answer').style.maxHeight =
+            faqItems[0].querySelector('.faq-answer-inner').scrollHeight + 'px';
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                // 手风琴互斥：全部收起
+                faqItems.forEach(inner => {
+                    inner.classList.remove('active');
+                    inner.querySelector('.faq-answer').style.maxHeight = null;
+                });
+                // 如果原本不是展开的，则展开点击项
+                if (!isActive) {
+                    item.classList.add('active');
+                    item.querySelector('.faq-answer').style.maxHeight =
+                        item.querySelector('.faq-answer-inner').scrollHeight + 'px';
+                }
+            });
+        });
+        // ===== 评论列表动态生成 =====
+        (function() {
+            const commentContainer = document.getElementById('commentList');
+            const nicknames = [
+                '清风挽月', '追剧不熬夜', '夜雨声烦', '半盏流年', '网瘾少年阿凯',
+                '星河入梦', '南风知我意', '剧情控小鹿', '影迷老张', '云端旅人',
+                '星辰大海', '番茄炒蛋', '蜜桃乌龙茶', '路过的假面骑士', '芝士雪豹',
+                '代码写不动的暮', '桥洞底下盖小被', '烧烤啤酒配电影', '凌晨四点的洛杉矶', '奶茶三分甜',
+                '雨夜带刀不带伞', '北方有佳人', '山月不知心里事', '皮卡丘的充电宝', '一只柠檬精',
+                '骑着蜗牛去兜风', '在逃公主苏苏', '想躺平的白菜', '重度网抑云患者', '奥利奥的奥',
+                '饭团子', '阿伟死了', '王小明的猫', '爱吃火锅的喵', '咕咕鸡',
+                '日常求更新', '摸鱼大师姐', '潜水看帖的鱼', '五角星发卡', '秃头少女小葵',
+                '路人甲乙丙', '假装有昵称', '默默吃瓜的瓜', '风吹过的街道', '灯塔看守人',
+                '便利店不眠夜', '白日梦想家', '午夜飞行家', '江湖夜雨十年灯', '春有百花秋有月'
+            ];
+            const comments = [
+                "这游戏剧情太顶了！第三章结尾的反转我现在还没缓过来。",
+                "林晚这个角色塑造得太丰满了，谁能想到她还有那样一段过去。",
+                "玩过demo来报道，画面表现力完全不输3A大作。",
+                "求快点出正式版吧，测试版剧情不够玩啊！",
+                "那个时间回溯的设定太妙了，不是简单的SL，整个设定都跟剧情融合。",
+                "配音阵容真的好强，感觉像在看一部高质量广播剧。",
+                "雾港那章的氛围感简直了，晚上一个人玩有点害怕。",
+                "办公室抽屉里的照片彩蛋你们发现了吗？细思极恐。",
+                "我一共打了五个结局，没有一个是不流泪的。",
+                "支线任务的文案也写得很用心，完全不敷衍。",
+                "主角失忆这个设定虽然老，但执行得实在是太出色了。",
+                "灰鸽组织的阴谋线埋得够深，二周目才发现之前的对话全是伏笔。",
+                "能不能出一个角色DLC，想操控林晚特工出任务！",
+                "音乐超好听！尤其是酒吧那首钢琴曲，求上架音乐平台。",
+                "云存档功能太方便了，公司摸鱼玩一会，回家接着玩。",
+                "动作捕捉花絮笑死我了，演员们好拼。",
+                "结局的钢琴曲彩蛋你们听出来了吗？竟然是电话号码。",
+                "每日任务打卡，希望更新再快点！",
+                "说实话，这是我今年玩到的最有诚意的互动游戏。",
+                "剧情里的信件小细节做得好，手写字都很有质感。",
+                "喜欢恐怖元素的朋友有福了，孤儿院那关瘆人。",
+                "希望官方能出美术设定集，场景太美了。",
+                "选项设计的很巧妙，有时候不是选对错而是选立场。",
+                "第二章节的追逐戏份好刺激，手心都在出汗。",
+                "听说隐藏结局需要放弃选项才能触发？真的假的。",
+                "制作人访谈看了三遍了，感觉团队是真的热爱这个题材。",
+                "每个NPC都有自己的故事，让人不忍心只是当工具人。",
+                "最后决战前那个决定同伴去留的选项，我犹豫了整整十分钟。",
+                "近期玩过最值得推荐给朋友的游戏，没有之一。",
+                "为什么没有跳章节功能？想重温特定剧情只能从头打。",
+                "新增的角色支线什么时候上？等不及了。",
+                "虽然有点恐怖，但越吓人越想玩是我的问题吗？",
+                "感觉比很多院线电影都好看，这剧本真的绝。",
+                "期待后续的番外DLC，制作组别偷懒啊！",
+                "从电视剧追到游戏，改编得很有诚意。老玩家表示满意。",
+                "刚通关的结局二，泪崩了。沈彻终于找回了记忆，但代价太重。",
+                "手残玩家表示动作QTE部分友好，不会卡关太严重。",
+                "一个通了全结局的玩家友情提示：记得检查每章的字条。",
+                "强烈建议戴上耳机玩，环境音效非常沉浸。",
+                "有谁是冲着林晚来的？举手让我看看。",
+                "结局七的解读有人写了吗？感觉细思恐极。",
+                "儿童节更新那个小玩偶彩蛋好可爱，但放在这氛围里好诡异。",
+                "配音演员名单什么时候公布？想关注一波。",
+                "测试服闪退问题好像修了，点赞官方效率。",
+                "金克木那段推理戏太精彩了，智商被碾压的感觉。",
+                "老猫这个反派意外地有魅力，想看他年轻时的故事。",
+                "海边灯塔那一幕的夕阳，真的好美，截图当壁纸了。",
+                "为什么我的选择导向结局五？有没有人和我一样？",
+                "开发团队是懂互动的，各种彩蛋让人会心一笑。",
+                "希望手机版早日优化好，低配机也想玩。"
+            ];
+            const tags = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'];
+            // 生成时间（近30天内，精确到分钟）
+            const now = new Date();
+            const commentsData = [];
+            for (let i = 0; i < 50; i++) {
+                const randomTime = new Date(now - Math.floor(Math.random() * 30 * 24 * 60 * 60 * 1000));
+                const formattedTime =
+                    randomTime.getFullYear() + '-' +
+                    String(randomTime.getMonth() + 1).padStart(2, '0') + '-' +
+                    String(randomTime.getDate()).padStart(2, '0') + ' ' +
+                    String(randomTime.getHours()).padStart(2, '0') + ':' +
+                    String(randomTime.getMinutes()).padStart(2, '0');
+                commentsData.push({
+                    nickname: nicknames[i],
+                    content: comments[i],
+                    tag: tags[Math.floor(Math.random() * tags.length)],
+                    likes: Math.floor(Math.random() * 1000),
+                    replies: Math.floor(Math.random() * 50),
+                    time: formattedTime
+                });
+            }
+            // 按时间降序排列
+            commentsData.sort((a, b) => new Date(b.time) - new Date(a.time));
+            // 渲染评论
+            commentsData.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'comment-card';
+                const avatarInitial = item.nickname.charAt(0);
+                const tagIconMap = {
+                    '热议': '🔥',
+                    '理性': '💡',
+                    '热门': '⭐',
+                    '观点': '💬',
+                    '精彩': '✨',
+                    '讨论': '💭',
+                    '催更': '🏃',
+                    '好评': '👍'
+                };
+                card.innerHTML = `
+                    <div class="comment-header">
+                        <div class="comment-avatar">${avatarInitial}</div>
+                        <span class="comment-nickname">${item.nickname}</span>
+                        <span class="comment-time">${item.time}</span>
+                    </div>
+                    <div class="comment-tag">${tagIconMap[item.tag] || '💬'} ${item.tag}</div>
+                    <div class="comment-content">${item.content}</div>
+                    <div class="comment-footer">
+                        <span>↺ 回复</span>
+                        <span>👍 ${item.likes}</span>
+                        <span>💬 ${item.replies}</span>
+                    </div>
+                `;
+                commentContainer.appendChild(card);
+            });
+        })();
+        // ===== 发布留言模拟 =====
+        function handlePublish() {
+            const input = document.querySelector('.comment-form input');
+            const textarea = document.querySelector('.comment-form textarea');
+            const name = input.value.trim();
+            const content = textarea.value.trim();
+            if (!name || !content) {
+                alert('请填写昵称和留言内容！');
+                return;
+            }
+            alert('留言发布成功！感谢你的参与。');
+            input.value = '';
+            textarea.value = '';
+        }
+    </script>
+    <!-- ===== 结构化数据 SEO ===== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "《17暗黑爆料免费吃》的核心剧情设定是什么？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "故事背景设定在近未来的架空都市临江城，玩家扮演记忆缺失的私家侦探沈彻，调查七人失踪事件，揭露灰鸽组织的阴谋。游戏共有七个结局，取决于玩家关键选择。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "游戏中的时间回溯系统与常见SL机制有何不同？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "时间回溯消耗记忆碎片资源，仅可回到关键节点，会留下幽灵标记，NPC有既视感，部分线索需多次回溯才能出现。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "角色林晚有哪些隐藏背景设定？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "林晚表面是保险调查员，实际是灰鸽组织前特工夜莺，她的兄弟失踪与组织有关，好感度满时会在码头场景中披露核心机密。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《17暗黑爆料免费吃》中哪条支线剧情最容易被忽略？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "灰鸽子邮局支线，可在第二章节邮局废墟中找到1943年旧信，并获得钥匙解锁隐藏房间，内含关键日记线索，暗示时间悖论。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "《17暗黑爆料免费吃》与2019年电视剧《临江迷局》的主要差异是什么？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "游戏扩展了灰鸽组织设定，主角改为失忆侦探沈彻，新增三名原创角色，提供七大结局闭环叙事，案卷档案比剧版多30余份。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "游戏原声音乐有哪些隐藏彩蛋？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "第三章电台歌曲《夜航星》由制作人匿名创作；酒吧钢琴曲混入电视剧主题旋律；片尾钢琴音阶对应电话号码；雾港海鸥声为实地录音；数字专辑末尾藏有摩斯电码。"
+                }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "itemListElement": [{
+                "@type": "VideoObject",
+                "name": "首曝预告片《末路迷局》",
+                "description": "17暗黑爆料免费吃首个宣传片，迷雾都市、亦敌亦友，所有答案藏于选择之间。",
+                "uploadDate": "2026-01-12",
+                "duration": "PT2M35S"
+            }, {
+                "@type": "VideoObject",
+                "name": "双面特工林晚的角色之旅",
+                "description": "表面温柔保险员，实则身手不凡的特工。",
+                "uploadDate": "2026-01-18",
+                "duration": "PT1M28S"
+            }, {
+                "@type": "VideoObject",
+                "name": "动作捕捉拍摄实况",
+                "description": "演员身穿动捕服摔摔打打，导演亲自示范走位。",
+                "uploadDate": "2026-01-22",
+                "duration": "PT4M12S"
+            }, {
+                "@type": "VideoObject",
+                "name": "第三章雾港疑云线索全解读",
+                "description": "失踪的灯塔看守人、旧怀表、匿名信，三个关键线索指向惊人真相。",
+                "uploadDate": "2026-02-02",
+                "duration": "PT6M48S"
+            }, {
+                "@type": "VideoObject",
+                "name": "选择分支与好感度系统详解",
+                "description": "如何触发隐藏结局？NPC好感度如何影响剧情？",
+                "uploadDate": "2026-02-10",
+                "duration": "PT3M57S"
+            }, {
+                "@type": "VideoObject",
+                "name": "导演谈互动叙事设计初心",
+                "description": "我们想做的是让玩家在困境中读懂人性的复杂。",
+                "uploadDate": "2026-02-14",
+                "duration": "PT7M15S"
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "itemListElement": [{
+                "@type": "Article",
+                "headline": "17暗黑爆料免费吃开启限量删档测试，多线剧情等你探索",
+                "datePublished": "2026-02-18",
+                "description": "本次测试新增二周目专属隐藏章节，参与即有机会获得正式版限定皮肤。"
+            }, {
+                "@type": "Article",
+                "headline": "幕后特辑：如何打造电影级互动体验",
+                "datePublished": "2026-02-10",
+                "description": "从剧本打磨到分镜设计，从动作捕捉到配音调校。"
+            }, {
+                "@type": "Article",
+                "headline": "制作人访谈：我们想重新定义选择的意义",
+                "datePublished": "2026-01-28",
+                "description": "在17暗黑爆料免费吃中，没有绝对的对错，只有不同立场下的艰难取舍。"
+            }, {
+                "@type": "Article",
+                "headline": "新版本预告：高人气角色林晚个人支线上线",
+                "datePublished": "2026-01-15",
+                "description": "讲述她成为特工前的故事，操控年轻的夜莺执行首个暗杀任务。"
+            }, {
+                "@type": "Article",
+                "headline": "玩家社区热议：七大结局哪个最让你意难平？",
+                "datePublished": "2026-01-08",
+                "description": "雾海沉船结局以63%的提及率成为玩家心中最悲情选择。"
+            }, {
+                "@type": "Article",
+                "headline": "喜报：17暗黑爆料免费吃获年度最佳叙事设计提名",
+                "datePublished": "2025-12-30",
+                "description": "在2025年星云奖评选中获得两项重要提名。"
+            }]
+        }
+    </script>
+</body>
+</html>
